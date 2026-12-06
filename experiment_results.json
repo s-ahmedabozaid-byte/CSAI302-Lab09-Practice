@@ -1,0 +1,87 @@
+{
+    "configuration": {
+        "documents": 2000,
+        "dimension": 32,
+        "replication": 3,
+        "initial_nodes": 5,
+        "queries": 40,
+        "k": 10,
+        "seed": 42
+    },
+    "sharding_experiment": [
+        {
+            "vnodes": 1,
+            "moved_copies": 1032,
+            "total_original_copies": 6000,
+            "movement_fraction": 0.172,
+            "ideal_movement_fraction": 0.16666666666666666,
+            "per_node_copies": {
+                "node1": 968,
+                "node2": 1384,
+                "node3": 1385,
+                "node4": 616,
+                "node5": 615,
+                "node6": 1032
+            },
+            "mean_copies_per_node": 1000.0,
+            "std_copies_per_node": 314.4863537050005,
+            "coefficient_of_variation": 0.3144863537050005
+        },
+        {
+            "vnodes": 16,
+            "moved_copies": 787,
+            "total_original_copies": 6000,
+            "movement_fraction": 0.13116666666666665,
+            "ideal_movement_fraction": 0.16666666666666666,
+            "per_node_copies": {
+                "node1": 1099,
+                "node2": 1098,
+                "node3": 1160,
+                "node4": 1004,
+                "node5": 852,
+                "node6": 787
+            },
+            "mean_copies_per_node": 1000.0,
+            "std_copies_per_node": 136.80521432557558,
+            "coefficient_of_variation": 0.13680521432557557
+        },
+        {
+            "vnodes": 128,
+            "moved_copies": 897,
+            "total_original_copies": 6000,
+            "movement_fraction": 0.1495,
+            "ideal_movement_fraction": 0.16666666666666666,
+            "per_node_copies": {
+                "node1": 1011,
+                "node2": 1157,
+                "node3": 1067,
+                "node4": 901,
+                "node5": 967,
+                "node6": 897
+            },
+            "mean_copies_per_node": 1000.0,
+            "std_copies_per_node": 91.97644626026093,
+            "coefficient_of_variation": 0.09197644626026093
+        }
+    ],
+    "hnsw_experiment": [
+        {
+            "ef": 10,
+            "recall_at_10": 0.9275,
+            "hnsw_traversal_distances_per_query": 711.975,
+            "rerank_distances_per_query": 25.25,
+            "distances_per_query": 737.225,
+            "exact_distances_per_query": 6000.0,
+            "distance_reduction_fraction": 0.8771291666666666
+        },
+        {
+            "ef": 50,
+            "recall_at_10": 0.9925,
+            "hnsw_traversal_distances_per_query": 1698.725,
+            "rerank_distances_per_query": 20.525,
+            "distances_per_query": 1719.25,
+            "exact_distances_per_query": 6000.0,
+            "distance_reduction_fraction": 0.7134583333333333
+        }
+    ]
+}
